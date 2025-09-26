@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mountain/Chart Icon -->
+  <path d="M50,120 L80,80 L110,110 L150,50" fill="none" stroke="#1D9A9A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arrow -->
+  <path d="M150,50 L170,70 L150,50 L130,50" fill="none" stroke="#1D9A9A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Text -->
+  <text x="50" y="150" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#0A3D4F">FUNDED</text>
+  <text x="50" y="175" font-family="Arial, sans-serif" font-size="18" fill="#0A3D4F">PROGRAMGUIDE</text>
+</svg>

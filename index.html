@@ -1,0 +1,1855 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+	
+	<!-- Add Simple Icons from jsdelivr CDN -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons-font@v1/font/simple-icons.min.css">
+	<!-- Individual icon files -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/discord.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/facebook.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/instagram.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/reddit.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/telegram.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/threads.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/tiktok.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/whatsapp.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/x.svg">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/youtube.svg">
+	<link rel="stylesheet" href="card-styles.css">
+	
+	<title>Funded Program Guide - Light Theme</title>
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Funded Program Guide - Light Theme" />
+	<meta property="og:description" content="Compare 150+ Accounts, Top Prop Firms Discounts, Get Cashback." />
+	
+	<style>
+		/* Animation keyframes */
+		@keyframes fadeIn {
+			from { opacity: 0; transform: translateY(20px); }
+			to { opacity: 1; transform: translateY(0); }
+		}
+		
+		@keyframes pulse {
+			0% { transform: scale(1); }
+			50% { transform: scale(1.05); }
+			100% { transform: scale(1); }
+		}
+		
+		@keyframes shimmer {
+			0% { background-position: -100% 0; }
+			100% { background-position: 100% 0; }
+		}
+		
+		:root {
+			--primary-color: #1D9A9A;
+			--secondary-color: #0A3D4F;
+			--light-bg-color: #f8faff;
+			--light-text-color: #0A3D4F;
+			--light-accent-color: #e2e8f0;
+			--blue-accent: #1D9A9A;
+			--success-color: #06d6a0;
+			--warning-color: #ffbe0b;
+			--danger-color: #ef476f;
+			--gradient-primary: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			--gradient-accent: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			--shadow-soft: 0 10px 30px rgba(0,0,0,0.05);
+			--shadow-strong: 0 10px 30px rgba(29,154,154,0.15);
+			--border-radius: 12px;
+			--transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+		}
+		
+		body {
+			font-family: 'Inter', sans-serif;
+			background-color: var(--light-bg-color);
+			color: var(--light-text-color);
+			margin: 0;
+			padding: 0;
+			line-height: 1.6;
+		}
+		
+		h1, h2, h3, h4, h5, h6 {
+			font-family: 'Poppins', sans-serif;
+			font-weight: 600;
+			color: #222;
+		}
+		
+		.container {
+			width: 100%;
+			max-width: 1200px;
+			margin: 0 auto;
+			padding: 0 15px;
+		}
+		
+		/* Header Styles */
+		header {
+			background-color: rgba(255, 255, 255, 0.95);
+			backdrop-filter: blur(10px);
+			-webkit-backdrop-filter: blur(10px);
+			box-shadow: var(--shadow-soft);
+			padding: 15px 0;
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+			border-bottom: 1px solid rgba(29, 154, 154, 0.2);
+		}
+		
+		.header-container {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+		
+		.logo {
+			font-size: 24px;
+			font-weight: 700;
+			background: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
+			text-decoration: none;
+			position: relative;
+			padding: 5px 0;
+		}
+		
+		.logo::after {
+			content: '';
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 30%;
+			height: 3px;
+			background: #1D9A9A;
+			border-radius: 3px;
+		}
+		
+		.nav-menu {
+			display: flex;
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			gap: 5px;
+		}
+		
+		.nav-menu li {
+			margin-left: 5px;
+		}
+		
+		.nav-menu a {
+			color: var(--light-text-color);
+			text-decoration: none;
+			font-weight: 500;
+			padding: 8px 16px;
+			border-radius: var(--border-radius);
+			transition: var(--transition-smooth);
+			position: relative;
+			z-index: 1;
+			overflow: hidden;
+		}
+		
+		.nav-menu a::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			opacity: 0;
+			z-index: -1;
+			transition: var(--transition-smooth);
+			transform: translateY(100%);
+		}
+		
+		.nav-menu a:hover {
+			color: white;
+		}
+		
+		.nav-menu a:hover::before {
+			opacity: 1;
+			transform: translateY(0);
+		}
+		
+		/* Hero Section */
+		.hero {
+			background: linear-gradient(135deg, #f8faff 0%, rgba(29,154,154,0.1) 100%);
+			padding: 80px 0 60px;
+			text-align: center;
+			position: relative;
+			overflow: hidden;
+		}
+		
+		.hero::before {
+			content: '';
+			position: absolute;
+			top: -50%;
+			left: -50%;
+			width: 200%;
+			height: 200%;
+			background: radial-gradient(circle, rgba(29, 154, 154, 0.05) 10%, transparent 10.5%),
+						radial-gradient(circle, rgba(10, 61, 79, 0.05) 10%, transparent 10.5%);
+			background-size: 30px 30px;
+			background-position: 0 0, 15px 15px;
+			transform: rotate(30deg);
+			z-index: 1;
+		}
+		
+		.hero .container {
+			position: relative;
+			z-index: 2;
+		}
+		
+		.hero h1 {
+			font-size: 3rem;
+			margin-bottom: 20px;
+			color: var(--light-text-color);
+			font-weight: 700;
+			background: var(--gradient-primary);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
+			position: relative;
+			display: inline-block;
+		}
+		
+		.hero h1::after {
+			content: '';
+			position: absolute;
+			bottom: -5px;
+			left: 50%;
+			transform: translateX(-50%);
+			width: 80px;
+			height: 4px;
+			background: var(--gradient-accent);
+			border-radius: 2px;
+		}
+		
+		.hero p {
+			font-size: 1.3rem;
+			max-width: 800px;
+			margin: 0 auto 40px;
+			color: var(--light-text-color);
+			line-height: 1.6;
+		}
+		
+		.search-container {
+			max-width: 600px;
+			margin: 0 auto 40px;
+			position: relative;
+		}
+		
+		.search-input {
+			width: 100%;
+			padding: 16px 25px;
+			border: 1px solid rgba(226, 232, 240, 0.8);
+			border-radius: var(--border-radius);
+			font-size: 16px;
+			box-shadow: var(--shadow-soft);
+			transition: var(--transition-smooth);
+			background-color: rgba(255, 255, 255, 0.9);
+		}
+		
+		.search-input:focus {
+			outline: none;
+			border-color: #1D9A9A;
+			box-shadow: 0 10px 30px rgba(29,154,154,0.15);
+		}
+		
+		.filter-buttons {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 12px;
+			margin-bottom: 40px;
+		}
+		
+		.filter-btn {
+			background-color: rgba(255, 255, 255, 0.8);
+			color: #0A3D4F;
+			border: none;
+			padding: 10px 20px;
+			border-radius: var(--border-radius);
+			cursor: pointer;
+			font-weight: 500;
+			transition: var(--transition-smooth);
+			box-shadow: var(--shadow-soft);
+			backdrop-filter: blur(5px);
+			-webkit-backdrop-filter: blur(5px);
+		}
+		
+		.filter-btn:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 10px 30px rgba(29,154,154,0.15);
+			color: #1D9A9A;
+		}
+		
+		.filter-btn.active {
+			background: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			color: white;
+			transform: translateY(-3px);
+			box-shadow: 0 10px 30px rgba(29,154,154,0.25);
+		}
+		
+		.prop-firms {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+			gap: 20px;
+			margin-top: 40px;
+		}
+		
+		.prop-firm {
+			background-color: var(--light-accent-color);
+			border-radius: 8px;
+			padding: 15px;
+			text-align: center;
+			transition: transform 0.3s, box-shadow 0.3s;
+			height: 80px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		
+		.prop-firm:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+		}
+		
+		.prop-firm svg {
+			max-width: 100%;
+			max-height: 60px;
+		}
+		
+		/* Featured Programs Section */
+		.featured-programs {
+			padding: 60px 0;
+			background-color: white;
+		}
+		
+		.section-title {
+			text-align: center;
+			margin-bottom: 40px;
+		}
+		
+		.section-title h2 {
+			font-size: 2rem;
+			margin-bottom: 10px;
+		}
+		
+		.section-title p {
+			color: #666;
+			max-width: 800px;
+			margin: 0 auto;
+		}
+		
+		.programs-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+			gap: 30px;
+		}
+		
+		.program-card {
+			background-color: rgba(255, 255, 255, 0.9);
+			border-radius: var(--border-radius);
+			overflow: hidden;
+			box-shadow: var(--shadow-soft);
+			transition: var(--transition-smooth);
+			border: 1px solid rgba(226, 232, 240, 0.8);
+			backdrop-filter: blur(10px);
+			-webkit-backdrop-filter: blur(10px);
+		}
+		
+		.program-card:hover {
+			transform: translateY(-8px);
+			box-shadow: var(--shadow-strong);
+			border-color: rgba(76, 201, 240, 0.3);
+		}
+		
+		.program-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 5px;
+			background: var(--gradient-primary);
+			transform: scaleX(0);
+			transform-origin: left;
+			transition: var(--transition-smooth);
+		}
+		
+		.program-card:hover::before {
+			transform: scaleX(1);
+		}
+		
+		.program-header {
+			padding: 25px 20px;
+			border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			position: relative;
+		}
+		
+		.program-logo {
+			height: 45px;
+			width: auto;
+			filter: drop-shadow(0 2px 5px rgba(0,0,0,0.1));
+			transition: var(--transition-smooth);
+		}
+		
+		.program-card:hover .program-logo {
+			transform: scale(1.05);
+		}
+		
+		.program-badge {
+			background: linear-gradient(135deg, #1D9A9A, #0A3D4F);
+			color: white;
+			padding: 6px 12px;
+			border-radius: var(--border-radius);
+			font-size: 12px;
+			font-weight: 600;
+			box-shadow: 0 3px 10px rgba(29, 154, 154, 0.2);
+			letter-spacing: 0.5px;
+		}
+		
+		.program-body {
+			padding: 20px;
+		}
+		
+		.program-title {
+			font-size: 1.5rem;
+			margin-bottom: 15px;
+		}
+		
+		.program-features {
+			margin-bottom: 20px;
+		}
+		
+		.feature-item {
+			display: flex;
+			margin-bottom: 10px;
+		}
+		
+		.feature-label {
+			flex: 1;
+			color: #666;
+		}
+		
+		.feature-value {
+			flex: 1;
+			font-weight: 600;
+			text-align: right;
+		}
+		
+		.program-footer {
+			display: flex;
+			gap: 10px;
+			padding: 0 20px 20px;
+		}
+		
+		.btn-details {
+			flex: 1;
+			padding: 10px;
+			background-color: var(--light-accent-color);
+			color: var(--light-text-color);
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+			font-weight: 500;
+			transition: background-color 0.3s;
+		}
+		
+		.btn-details:hover {
+			background-color: #ddd;
+		}
+		
+		.btn-primary {
+			flex: 1;
+			padding: 12px;
+			background: var(--gradient-primary);
+			color: white;
+			border: none;
+			border-radius: var(--border-radius);
+			cursor: pointer;
+			font-weight: 600;
+			transition: var(--transition-smooth);
+			position: relative;
+			overflow: hidden;
+			box-shadow: 0 4px 15px rgba(67, 97, 238, 0.3);
+			z-index: 1;
+		}
+		
+		.btn-primary::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: var(--gradient-accent);
+			z-index: -1;
+			transition: var(--transition-smooth);
+			opacity: 0;
+		}
+		
+		.btn-primary:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 8px 25px rgba(67, 97, 238, 0.4);
+		}
+		
+		.btn-primary:hover::before {
+			opacity: 1;
+		}
+		
+		.view-all-container {
+			text-align: center;
+			margin-top: 50px;
+		}
+		
+		.btn-view-all {
+			padding: 14px 35px;
+			background-color: transparent;
+			color: var(--primary-color);
+			border: 2px solid transparent;
+			background-image: linear-gradient(white, white), var(--gradient-primary);
+			background-origin: border-box;
+			background-clip: padding-box, border-box;
+			border-radius: var(--border-radius);
+			cursor: pointer;
+			font-weight: 600;
+			transition: var(--transition-smooth);
+			position: relative;
+			box-shadow: var(--shadow-soft);
+		}
+		
+		.btn-view-all:hover {
+			transform: translateY(-3px);
+			box-shadow: var(--shadow-strong);
+			background-image: var(--gradient-primary), var(--gradient-primary);
+			color: white;
+		}
+		
+		/* Footer */
+		footer {
+			background-color: white;
+			border-top: 1px solid #eee;
+			padding: 40px 0;
+			text-align: center;
+		}
+		
+		.footer-links {
+			display: flex;
+			justify-content: center;
+			gap: 20px;
+			margin-bottom: 20px;
+		}
+		
+		.footer-links a {
+			color: var(--light-text-color);
+			text-decoration: none;
+		}
+		
+		.footer-links a:hover {
+			color: var(--primary-color);
+		}
+		
+		.copyright {
+			color: #777;
+			font-size: 14px;
+		}
+		
+		/* Responsive */
+		@media (max-width: 768px) {
+			.header-container {
+				flex-direction: column;
+				gap: 15px;
+			}
+			
+			.nav-menu {
+				margin-top: 15px;
+			}
+			
+			.hero h1 {
+				font-size: 2rem;
+			}
+			
+			.programs-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<header>
+		<div class="container header-container">
+			<div class="logo" style="animation: fadeIn 0.8s ease-out; display: flex; align-items: center;">
+				<img src="images/fpg-logo-new3.svg" alt="Funded Program Guide Logo" style="height: 120px; margin-right: 10px;">
+			</div>
+			<ul class="nav-menu">
+				<li><a href="#" style="animation: fadeIn 0.8s ease-out 0.1s forwards;">Comparison</a></li>
+				<li><a href="#" style="animation: fadeIn 0.8s ease-out 0.2s forwards;">Reviews</a></li>
+				<li><a href="#" style="animation: fadeIn 0.8s ease-out 0.4s forwards;">About</a></li>
+				<li><a href="#" style="animation: fadeIn 0.8s ease-out 0.5s forwards;">Contact</a></li>
+			</ul>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="container">
+			<h1 style="animation: fadeIn 0.8s ease-out;">We Research. You Profit.</h1>
+			<p style="animation: fadeIn 0.8s ease-out 0.2s forwards; opacity: 0;">Expert Analysis. Smart Decisions.</p>
+			
+			<div class="search-container" style="animation: fadeIn 0.8s ease-out 0.4s forwards; opacity: 0;">
+				<input type="text" class="search-input" placeholder="Search for prop firms...">
+				<button class="search-btn" style="position: absolute; right: 5px; top: 5px; background: var(--gradient-primary); color: white; border: none; border-radius: var(--border-radius); padding: 10px 20px; cursor: pointer; box-shadow: var(--shadow-soft); transition: var(--transition-smooth);" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='var(--shadow-strong)';" onmouseout="this.style.transform='';this.style.boxShadow='var(--shadow-soft)';">Search</button>
+			</div>
+			
+			<div class="advanced-filters" style="max-width: 700px; margin: 20px auto; background-color: white; border-radius: 10px; padding: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+				<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
+					<div style="flex: 1; min-width: 200px;">
+						<label style="display: block; margin-bottom: 8px; font-weight: 500; color: #333; text-align: left;">Account Size</label>
+						<select style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;">
+							<option value="">Any Size</option>
+							<option value="10k">$10,000</option>
+							<option value="25k">$25,000</option>
+							<option value="50k">$50,000</option>
+							<option value="100k">$100,000</option>
+							<option value="200k">$200,000+</option>
+						</select>
+					</div>
+					<div style="flex: 1; min-width: 200px;">
+						<label style="display: block; margin-bottom: 8px; font-weight: 500; color: #333; text-align: left;">Trading Style</label>
+						<select style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;">
+							<option value="">Any Style</option>
+							<option value="swing">Swing Trading</option>
+							<option value="day">Day Trading</option>
+							<option value="scalping">Scalping</option>
+							<option value="position">Position Trading</option>
+						</select>
+					</div>
+					<div style="flex: 1; min-width: 200px;">
+						<label style="display: block; margin-bottom: 8px; font-weight: 500; color: #333; text-align: left;">Max Challenge Fee</label>
+						<select style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;">
+							<option value="">Any Fee</option>
+							<option value="100">Under $100</option>
+							<option value="200">Under $200</option>
+							<option value="500">Under $500</option>
+							<option value="1000">Under $1,000</option>
+						</select>
+					</div>
+				</div>
+				<div style="margin-top: 15px;">
+					<div style="text-align: left; margin-bottom: 10px;">
+						<label style="font-weight: 500; color: #333;">Profit Split</label>
+					</div>
+					<div style="display: flex; align-items: center; gap: 10px;">
+						<input type="range" min="50" max="100" value="70" style="flex-grow: 1; accent-color: #1D9A9A;">
+						<span style="font-weight: 500; color: #1D9A9A;">70%+</span>
+					</div>
+				</div>
+				<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+					<button style="background-color: #f8f9fa; color: #0A3D4F; border: 1px solid #1D9A9A; border-radius: 5px; padding: 8px 15px; cursor: pointer; transition: all 0.3s;" onmouseover="this.style.borderColor='#0A3D4F'; this.style.color='#1D9A9A'" onmouseout="this.style.borderColor='#1D9A9A'; this.style.color='#0A3D4F'">Reset Filters</button>
+					<button style="background-color: #1D9A9A; color: white; border: none; border-radius: 5px; padding: 8px 20px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">Apply Filters</button>
+				</div>
+			</div>
+			
+			<div class="filter-buttons">
+				<button class="filter-btn active">All</button>
+				<button class="filter-btn">Futures</button>
+				<button class="filter-btn">Forex</button>
+				<button class="filter-btn">Crypto</button>
+				<button class="filter-btn">Stocks</button>
+			</div>
+			
+			<div class="prop-firms" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; margin-top: 40px;">
+				<!-- FTMO Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">FTMO</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.8/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$10K - $200K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">80%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">14-30 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Forex, Stocks, Crypto</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Topstep Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">Topstep</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.6/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$50K - $150K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">80%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">7-21 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Futures</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- FundedTrading Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">FundedTrading</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.5/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$25K - $400K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">85%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">14-30 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Forex, Crypto</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- E8 Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">E8 Funding</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.7/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$25K - $250K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">80%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">7-14 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Forex, Futures</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Apex Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">Apex Trader</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.4/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$25K - $300K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">75%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">14-21 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Futures, Forex</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Earn2Trade Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">Earn2Trade</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.3/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$25K - $200K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">80%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">30-60 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Futures</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- The Fifth Trader Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">The Fifth</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.5/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$50K - $400K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">85%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">10-20 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Forex, Stocks</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<!-- City Traders Imperium Card -->
+				<div class="prop-firm-card" style="background-color: white; border-radius: 12px; overflow: visible; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: all 0.3s; height: 100%; border: none; margin-bottom: 10px;">
+					<div style="padding: 18px; background-color: #f5f8fa; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+						<div style="display: flex; justify-content: space-between; align-items: center;">
+							<div style="font-weight: 700; font-size: 20px; color: #2c3e50;">CTI</div>
+							<div style="background-color: #1D9A9A; padding: 4px 12px; border-radius: 20px; font-size: 13px; color: white; font-weight: 600;">4.6/5</div>
+						</div>
+					</div>
+					<div style="padding: 22px; display: flex; flex-direction: column; min-height: 180px;">
+						<div style="flex-grow: 1; margin-bottom: 20px;">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Account Size</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">$10K - $100K</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Profit Split</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">70%</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; margin-bottom: 14px; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Time to Funding</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">14-30 days</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; align-items: center;">
+								<span style="color: #7f8c8d; font-size: 14px; font-weight: 500;">Trading Style</span>
+								<span style="font-weight: 600; color: #2c3e50; font-size: 14px; text-align: right;">Forex, Indices</span>
+							</div>
+						</div>
+						<div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid #f0f0f0;">
+							<a href="#" style="display: block; background-color: #1D9A9A; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.3s; box-shadow: 0 2px 5px rgba(29, 154, 154, 0.2);" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</a>
+						</div>
+					</div>
+				</div>
+				
+				<div style="grid-column: 1 / -1; text-align: center; margin-top: 15px;">
+					<a href="#" style="display: inline-block; background-color: transparent; border: 2px solid #1D9A9A; color: #1D9A9A; padding: 8px 20px; border-radius: 5px; text-decoration: none; font-weight: 500; font-size: 14px;" onmouseover="this.style.backgroundColor='rgba(29, 154, 154, 0.1)'; this.style.borderColor='#0A3D4F'; this.style.color='#0A3D4F';" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#1D9A9A'; this.style.color='#1D9A9A';">View All Prop Firms</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="comparison-section" style="padding: 60px 0; background-color: #fff;">
+		<div class="container">
+			<div class="section-title" style="text-align: center; margin-bottom: 40px;">
+				<h2 style="font-size: 32px; margin-bottom: 10px; color: #333;">Compare Prop Firms</h2>
+				<p style="font-size: 16px; color: #666; max-width: 700px; margin: 0 auto;">Find the perfect prop firm for your trading style and goals</p>
+			</div>
+			
+			<div style="overflow-x: auto;">
+				<table style="width: 100%; border-collapse: collapse; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border-radius: 8px; overflow: hidden;">
+					<thead>
+						<tr style="background-color: #1D9A9A; color: white;">
+							<th style="padding: 15px; text-align: left; font-weight: 600;">Prop Firm</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Account Sizes</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Profit Split</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Challenge Fee</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Time to Funding</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Trading Styles</th>
+							<th style="padding: 15px; text-align: center; font-weight: 600;">Rating</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr style="border-bottom: 1px solid #eee; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">FTMO</td>
+							<td style="padding: 15px; text-align: center;">$10K - $200K</td>
+							<td style="padding: 15px; text-align: center;">80%</td>
+							<td style="padding: 15px; text-align: center;">$155 - $1,080</td>
+							<td style="padding: 15px; text-align: center;">14-30 days</td>
+							<td style="padding: 15px; text-align: center;">Forex, Stocks, Crypto</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.8/5</span></td>
+						</tr>
+						<tr style="border-bottom: 1px solid #eee; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">Topstep</td>
+							<td style="padding: 15px; text-align: center;">$50K - $150K</td>
+							<td style="padding: 15px; text-align: center;">80%</td>
+							<td style="padding: 15px; text-align: center;">$165 - $375</td>
+							<td style="padding: 15px; text-align: center;">7-21 days</td>
+							<td style="padding: 15px; text-align: center;">Futures</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.6/5</span></td>
+						</tr>
+						<tr style="border-bottom: 1px solid #eee; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">FundedTrading</td>
+							<td style="padding: 15px; text-align: center;">$25K - $400K</td>
+							<td style="padding: 15px; text-align: center;">85%</td>
+							<td style="padding: 15px; text-align: center;">$99 - $799</td>
+							<td style="padding: 15px; text-align: center;">14-30 days</td>
+							<td style="padding: 15px; text-align: center;">Forex, Crypto</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.5/5</span></td>
+						</tr>
+						<tr style="border-bottom: 1px solid #eee; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">E8 Funding</td>
+							<td style="padding: 15px; text-align: center;">$25K - $250K</td>
+							<td style="padding: 15px; text-align: center;">80%</td>
+							<td style="padding: 15px; text-align: center;">$85 - $550</td>
+							<td style="padding: 15px; text-align: center;">7-14 days</td>
+							<td style="padding: 15px; text-align: center;">Forex, Futures</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.7/5</span></td>
+						</tr>
+						<tr style="border-bottom: 1px solid #eee; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">Apex Trader</td>
+							<td style="padding: 15px; text-align: center;">$25K - $300K</td>
+							<td style="padding: 15px; text-align: center;">75%</td>
+							<td style="padding: 15px; text-align: center;">$125 - $675</td>
+							<td style="padding: 15px; text-align: center;">14-21 days</td>
+							<td style="padding: 15px; text-align: center;">Futures, Forex</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.4/5</span></td>
+						</tr>
+						<tr style="transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f9f9f9'" onmouseout="this.style.backgroundColor='white'">
+							<td style="padding: 15px; font-weight: 600; color: #333;">Earn2Trade</td>
+							<td style="padding: 15px; text-align: center;">$25K - $200K</td>
+							<td style="padding: 15px; text-align: center;">80%</td>
+							<td style="padding: 15px; text-align: center;">$150 - $500</td>
+							<td style="padding: 15px; text-align: center;">30-60 days</td>
+							<td style="padding: 15px; text-align: center;">Futures</td>
+							<td style="padding: 15px; text-align: center;"><span style="color: #1D9A9A; font-weight: 600;">4.3/5</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			
+			<div style="text-align: center; margin-top: 30px;">
+				<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#167575'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Full Comparison</a>
+			</div>
+		</div>
+	</section>
+	
+
+
+	
+
+	<section class="data-algo-section" style="padding: 60px 0; background-color: #fff;">
+		<div class="container">
+			<div class="section-title" style="text-align: center; margin-bottom: 40px;">
+				<h2 style="font-size: 32px; margin-bottom: 10px; color: #333;">Data & Algorithms</h2>
+				<p style="font-size: 16px; color: #666; max-width: 700px; margin: 0 auto;">Leverage advanced data analysis and algorithmic trading strategies to improve your prop firm performance</p>
+			</div>
+			
+			<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; margin-bottom: 40px;">
+				<!-- Left Column - Data Analysis -->
+				<div style="flex: 1; min-width: 300px;">
+					<div style="background-color: #f8f9fa; border-radius: 10px; padding: 30px; height: 100%;">
+						<div style="display: flex; align-items: center; margin-bottom: 20px;">
+							<div style="width: 50px; height: 50px; border-radius: 50%; background-color: #1D9A9A; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+								</svg>
+							</div>
+							<h3 style="margin: 0; font-size: 22px; color: #333;">Market Data Analysis</h3>
+						</div>
+						
+						<p style="color: #666; line-height: 1.6; margin-bottom: 20px;">Access comprehensive market data analysis tools to identify patterns, trends, and potential trading opportunities across multiple timeframes.</p>
+						
+						<ul style="padding-left: 20px; margin-bottom: 25px;">
+							<li style="color: #666; margin-bottom: 10px;">Historical price data analysis with advanced visualization</li>
+							<li style="color: #666; margin-bottom: 10px;">Volatility metrics and market sentiment indicators</li>
+							<li style="color: #666; margin-bottom: 10px;">Correlation analysis between different markets</li>
+							<li style="color: #666;">Economic calendar integration with impact analysis</li>
+						</ul>
+						
+						<div style="background-color: rgba(29, 154, 154, 0.1); border-radius: 8px; padding: 15px; margin-bottom: 20px;">
+							<div style="display: flex; align-items: center; margin-bottom: 10px;">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
+									<circle cx="12" cy="12" r="10"></circle>
+									<line x1="12" y1="8" x2="12" y2="12"></line>
+									<line x1="12" y1="16" x2="12.01" y2="16"></line>
+								</svg>
+								<h4 style="margin: 0; font-size: 16px; color: #0A3D4F;">Pro Tip</h4>
+							</div>
+							<p style="margin: 0; color: #666; font-size: 14px;">Combine multiple data sources to validate your trading signals and reduce false positives in your strategy.</p>
+						</div>
+						
+						<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">Explore Data Tools</a>
+					</div>
+				</div>
+				
+				<!-- Right Column - Algorithmic Trading -->
+				<div style="flex: 1; min-width: 300px;">
+					<div style="background-color: #f8f9fa; border-radius: 10px; padding: 30px; height: 100%;">
+						<div style="display: flex; align-items: center; margin-bottom: 20px;">
+							<div style="width: 50px; height: 50px; border-radius: 50%; background-color: #1D9A9A; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+									<line x1="8" y1="21" x2="16" y2="21"></line>
+									<line x1="12" y1="17" x2="12" y2="21"></line>
+								</svg>
+							</div>
+							<h3 style="margin: 0; font-size: 22px; color: #333;">Algorithmic Trading</h3>
+						</div>
+						
+						<p style="color: #666; line-height: 1.6; margin-bottom: 20px;">Implement and backtest algorithmic trading strategies that can be deployed across multiple prop firm platforms with consistent execution.</p>
+						
+						<ul style="padding-left: 20px; margin-bottom: 25px;">
+							<li style="color: #666; margin-bottom: 10px;">Pre-built strategy templates with customizable parameters</li>
+							<li style="color: #666; margin-bottom: 10px;">Comprehensive backtesting with detailed performance metrics</li>
+							<li style="color: #666; margin-bottom: 10px;">Risk management rules and position sizing algorithms</li>
+							<li style="color: #666;">API integration with major prop firm platforms</li>
+						</ul>
+						
+						<div style="background-color: rgba(29, 154, 154, 0.1); border-radius: 8px; padding: 15px; margin-bottom: 20px;">
+							<div style="display: flex; align-items: center; margin-bottom: 10px;">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
+									<circle cx="12" cy="12" r="10"></circle>
+									<line x1="12" y1="8" x2="12" y2="12"></line>
+									<line x1="12" y1="16" x2="12.01" y2="16"></line>
+								</svg>
+								<h4 style="margin: 0; font-size: 16px; color: #0A3D4F;">Pro Tip</h4>
+							</div>
+							<p style="margin: 0; color: #666; font-size: 14px;">Start with a simple strategy and gradually add complexity as you validate each component's effectiveness.</p>
+						</div>
+						
+						<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">Build Algorithms</a>
+					</div>
+				</div>
+			</div>
+			
+			<!-- Performance Metrics -->
+			<div style="background: rgba(16, 33, 60, 0.7); backdrop-filter: blur(10px); border-radius: 15px; padding: 40px; margin-top: 40px; border: 1px solid rgba(0, 174, 255, 0.2); box-shadow: 0 0 30px rgba(0, 140, 255, 0.15), inset 0 0 30px rgba(0, 140, 255, 0.05);">
+				<h3 style="margin-top: 0; margin-bottom: 30px; font-size: 24px; color: #fff; text-align: center; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 0 10px rgba(0,150,255,0.5);">QUANTUM PERFORMANCE METRICS</h3>
+				
+				<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 25px;">
+					<!-- Metric 1 -->
+					<div style="flex: 1; min-width: 200px; background: rgba(0, 20, 40, 0.5); border-radius: 15px; padding: 25px; box-shadow: 0 0 20px rgba(0, 140, 255, 0.2); border: 1px solid rgba(0, 174, 255, 0.2); position: relative; overflow: hidden; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 30px rgba(0, 140, 255, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 0 20px rgba(0, 140, 255, 0.2)'">
+						<div style="position: absolute; top: -20px; right: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(0,212,255,0.15) 0%, rgba(9,9,121,0) 70%); filter: blur(15px);"></div>
+						<h4 style="margin-top: 0; margin-bottom: 15px; font-size: 18px; color: #a0c5ff; letter-spacing: 1px;">WIN RATE</h4>
+						<p style="font-size: 36px; font-weight: 700; color: #00c6ff; margin: 0; text-shadow: 0 0 10px rgba(0,198,255,0.5);">68.5%</p>
+						<div style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; margin-top: 20px; overflow: hidden; position: relative;">
+							<div style="width: 68.5%; height: 100%; background: linear-gradient(90deg, #00c6ff, #0072ff); border-radius: 10px; position: relative;">
+								<div style="position: absolute; top: 0; right: 0; height: 100%; width: 5px; background: rgba(255,255,255,0.7); filter: blur(3px);"></div>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Metric 2 -->
+					<div style="flex: 1; min-width: 200px; background: rgba(0, 20, 40, 0.5); border-radius: 15px; padding: 25px; box-shadow: 0 0 20px rgba(0, 140, 255, 0.2); border: 1px solid rgba(0, 174, 255, 0.2); position: relative; overflow: hidden; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 30px rgba(0, 140, 255, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 0 20px rgba(0, 140, 255, 0.2)'">
+						<div style="position: absolute; top: -20px; right: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(46,204,113,0.15) 0%, rgba(9,9,121,0) 70%); filter: blur(15px);"></div>
+						<h4 style="margin-top: 0; margin-bottom: 15px; font-size: 18px; color: #a0c5ff; letter-spacing: 1px;">PROFIT FACTOR</h4>
+						<p style="font-size: 36px; font-weight: 700; color: #2ecc71; margin: 0; text-shadow: 0 0 10px rgba(46,204,113,0.5);">2.4</p>
+						<div style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; margin-top: 20px; overflow: hidden; position: relative;">
+							<div style="width: 80%; height: 100%; background: linear-gradient(90deg, #2ecc71, #27ae60); border-radius: 10px; position: relative;">
+								<div style="position: absolute; top: 0; right: 0; height: 100%; width: 5px; background: rgba(255,255,255,0.7); filter: blur(3px);"></div>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Metric 3 -->
+					<div style="flex: 1; min-width: 200px; background: rgba(0, 20, 40, 0.5); border-radius: 15px; padding: 25px; box-shadow: 0 0 20px rgba(0, 140, 255, 0.2); border: 1px solid rgba(0, 174, 255, 0.2); position: relative; overflow: hidden; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 30px rgba(0, 140, 255, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 0 20px rgba(0, 140, 255, 0.2)'">
+						<div style="position: absolute; top: -20px; right: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(231,76,60,0.15) 0%, rgba(9,9,121,0) 70%); filter: blur(15px);"></div>
+						<h4 style="margin-top: 0; margin-bottom: 15px; font-size: 18px; color: #a0c5ff; letter-spacing: 1px;">MAX DRAWDOWN</h4>
+						<p style="font-size: 36px; font-weight: 700; color: #e74c3c; margin: 0; text-shadow: 0 0 10px rgba(231,76,60,0.5);">4.2%</p>
+						<div style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; margin-top: 20px; overflow: hidden; position: relative;">
+							<div style="width: 42%; height: 100%; background: linear-gradient(90deg, #e74c3c, #c0392b); border-radius: 10px; position: relative;">
+								<div style="position: absolute; top: 0; right: 0; height: 100%; width: 5px; background: rgba(255,255,255,0.7); filter: blur(3px);"></div>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Metric 4 -->
+					<div style="flex: 1; min-width: 200px; background: rgba(0, 20, 40, 0.5); border-radius: 15px; padding: 25px; box-shadow: 0 0 20px rgba(0, 140, 255, 0.2); border: 1px solid rgba(0, 174, 255, 0.2); position: relative; overflow: hidden; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 30px rgba(0, 140, 255, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 0 20px rgba(0, 140, 255, 0.2)'">
+						<div style="position: absolute; top: -20px; right: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(243,156,18,0.15) 0%, rgba(9,9,121,0) 70%); filter: blur(15px);"></div>
+						<h4 style="margin-top: 0; margin-bottom: 15px; font-size: 18px; color: #a0c5ff; letter-spacing: 1px;">SHARPE RATIO</h4>
+						<p style="font-size: 36px; font-weight: 700; color: #f39c12; margin: 0; text-shadow: 0 0 10px rgba(243,156,18,0.5);">1.8</p>
+						<div style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; margin-top: 20px; overflow: hidden; position: relative;">
+							<div style="width: 60%; height: 100%; background: linear-gradient(90deg, #f39c12, #d35400); border-radius: 10px; position: relative;">
+								<div style="position: absolute; top: 0; right: 0; height: 100%; width: 5px; background: rgba(255,255,255,0.7); filter: blur(3px);"></div>
+							</div>
+						</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<div style="text-align: center; margin-top: 40px;">
+				<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">Access Full Analytics Suite</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="deals-section" style="background-color: #f8f9fa; padding: 60px 0;">
+		<div class="container">
+			<div class="section-title" style="text-align: center; margin-bottom: 30px;">
+				<h2 style="font-size: 32px; margin-bottom: 10px; color: #333;">FPF Top 5 - September Promos</h2>
+				<p style="font-size: 16px; color: #666; max-width: 700px; margin: 0 auto;">Verified firms, top discounts.</p>
+			</div>
+			
+			<div style="max-width: 1000px; margin: 0 auto; background-color: #fff; border-radius: 20px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+				<!-- Deal Card 1 -->
+				<div style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 15px;">
+					<div style="display: flex; align-items: center; gap: 20px;">
+						<div style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 5px;">
+							<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/apex-logo-wide-dark-e1743323034570.png" alt="Apex Trader Funding logo" style="width: 100%; height: 100%; object-fit: contain;">
+						</div>
+						<div>
+							<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #333; font-weight: 600;">Apex Trader Funding</h3>
+							<p style="margin: 0; font-size: 16px; color: #666;">50% OFF + Evaluations</p>
+						</div>
+					</div>
+					<a href="#" style="background-color: #1D9A9A !important; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 500; font-size: 16px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#167575' !important" onmouseout="this.style.backgroundColor='#1D9A9A' !important">Buy Apex</a>
+				</div>
+				
+				<!-- Deal Card 2 -->
+				<div style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 15px;">
+					<div style="display: flex; align-items: center; gap: 20px;">
+						<div style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 5px;">
+							<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/mffu.png" alt="My Funded Futures logo" style="width: 100%; height: 100%; object-fit: contain;">
+						</div>
+						<div>
+							<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #333; font-weight: 600;">My Funded Futures</h3>
+							<p style="margin: 0; font-size: 16px; color: #666;">50% OFF + New Users</p>
+						</div>
+					</div>
+					<a href="#" style="background-color: #1D9A9A !important; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 500; font-size: 16px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#167575' !important" onmouseout="this.style.backgroundColor='#1D9A9A' !important">Buy MFFU</a>
+				</div>
+				
+				<!-- Deal Card 3 -->
+				<div style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 15px;">
+					<div style="display: flex; align-items: center; gap: 20px;">
+						<div style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 5px;">
+							<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/Color-logo-with-background-5.png" alt="Tradeify logo" style="width: 100%; height: 100%; object-fit: contain;">
+						</div>
+						<div>
+							<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #333; font-weight: 600;">Tradeify</h3>
+							<p style="margin: 0; font-size: 16px; color: #666;">30% OFF + All Plans</p>
+						</div>
+					</div>
+					<a href="#" style="background-color: #1D9A9A !important; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 500; font-size: 16px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#167575' !important" onmouseout="this.style.backgroundColor='#1D9A9A' !important">Buy Tradeify</a>
+				</div>
+				
+				<!-- Deal Card 4 -->
+				<div style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 15px;">
+					<div style="display: flex; align-items: center; gap: 20px;">
+						<div style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 5px;">
+							<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/04/tpt3-e1743513696936.png" alt="Take Profit Trader logo" style="width: 100%; height: 100%; object-fit: contain;">
+						</div>
+						<div>
+							<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #333; font-weight: 600;">Take Profit Trader</h3>
+							<p style="margin: 0; font-size: 16px; color: #666;">40% OFF + No Activation Fee</p>
+						</div>
+					</div>
+					<a href="#" style="background-color: #1D9A9A !important; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 500; font-size: 16px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#167575' !important" onmouseout="this.style.backgroundColor='#1D9A9A' !important">Buy TPT</a>
+				</div>
+				
+				<!-- Deal Card 5 -->
+				<div style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 15px;">
+					<div style="display: flex; align-items: center; gap: 20px;">
+						<div style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background-color: #0c2461;">
+							<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/bulenox3-e1743360922835.png" alt="Bulenox logo" style="width: 60px; height: 60px; border-radius: 8px; object-fit: contain;">
+						</div>
+						<div>
+							<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #333; font-weight: 600;">Bulenox</h3>
+							<p style="margin: 0; font-size: 16px; color: #666;">91% OFF + Option 1 Evals</p>
+						</div>
+					</div>
+					<a href="#" style="background-color: #1D9A9A !important; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 500; font-size: 16px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#167575' !important" onmouseout="this.style.backgroundColor='#1D9A9A' !important">Buy Bulenox</a>
+				</div>
+				
+				<!-- Promo Code -->
+				<div style="display: flex; align-items: center; justify-content: center; margin-top: 30px; background-color: #f8f9fa; padding: 15px; border-radius: 10px;">
+					<span style="font-size: 18px; color: #333; margin-right: 10px;">Use code</span>
+					<span style="background-color: #2c3e50; color: white; padding: 5px 15px; border-radius: 5px; font-weight: bold; font-size: 18px; margin-right: 10px;">FPG</span>
+					<span style="font-size: 18px; color: #333;">for the best available discount</span>
+				</div>
+			</div>
+			
+			<div style="display: none; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 20px; max-width: 1200px; margin-left: auto; margin-right: auto;">
+				<!-- Deal Card 1 -->
+				<div style="background-color: white; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; position: relative; height: 100%;" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 15px 30px rgba(52, 152, 219, 0.15)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.08)';">
+					<div style="position: relative; overflow: hidden;">
+						<div style="position: absolute; top: 15px; right: 15px; z-index: 10;">
+							<span style="background: linear-gradient(135deg, #ff6b6b, #ee5253); padding: 4px 8px; border-radius: 30px; font-size: 9px; font-weight: bold; color: white; box-shadow: 0 4px 10px rgba(238, 82, 83, 0.3);">HOT DEAL</span>
+						</div>
+						<img src="https://via.placeholder.com/400x200/3498db/ffffff?text=FTMO" style="width: 100%; height: 100px; object-fit: cover; transition: transform 0.5s;" alt="FTMO" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+						<div style="position: absolute; bottom: 0; left: 0; right: 0; height: 40px; background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);"></div>
+					</div>
+					<div style="padding: 20px; display: flex; flex-direction: column; height: calc(100% - 100px);">
+						<div style="display: flex; align-items: center; margin-bottom: 15px;">
+							<div style="width: 50px; height: 50px; background-color: #f8f9fa; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 12px; border: 1px solid #eee; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+								<svg width="30" height="30" viewBox="0 0 100 40">
+									<text x="50" y="25" font-family="Arial" font-size="18" font-weight="bold" fill="#333" text-anchor="middle">FTMO</text>
+								</svg>
+							</div>
+							<div>
+								<h3 style="margin: 0 0 5px 0; font-size: 14px; color: #2c3e50; font-weight: 700;">FTMO Challenge</h3>
+								<div style="display: flex; align-items: center;">
+									<span style="font-size: 14px; font-weight: bold; background: linear-gradient(135deg, #3498db, #2980b9); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">25% OFF</span>
+									<span style="margin-left: 10px; background-color: rgba(52, 152, 219, 0.1); color: #3498db; padding: 3px 6px; border-radius: 6px; font-size: 10px; font-weight: bold;">SAVE $135</span>
+								</div>
+							</div>
+						</div>
+						
+						<div style="background-color: #f8f9fa; padding: 12px; border-radius: 12px; margin-bottom: 15px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+								<span style="color: #666; font-size: 11px;">Regular Price:</span>
+								<span style="text-decoration: line-through; color: #999; font-size: 11px;">$540</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 10px;">
+								<span style="font-size: 12px; color: #2c3e50;">Deal Price:</span>
+								<span style="color: #3498db; font-size: 14px;">$405</span>
+							</div>
+							<div style="margin-top: 10px; font-size: 12px; color: #555;">
+								<span style="display: block; margin-bottom: 6px;">✓ Valid for all account sizes</span>
+								<span style="display: block; margin-bottom: 6px;">✓ Includes free retry</span>
+								<span style="display: block;">✓ Profit split: <strong>80%</strong></span>
+							</div>
+						</div>
+						
+						<div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
+							<button style="width: 100%; padding: 12px; background: linear-gradient(135deg, #3498db, #2980b9); color: white; border: none; border-radius: 8px; font-weight: 600; font-size: 15px; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 15px rgba(52, 152, 219, 0.3)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 10px rgba(52, 152, 219, 0.2)';">Get This Deal</button>
+							<a href="#" style="text-align: center; color: #666; text-decoration: none; font-size: 14px; transition: color 0.3s; padding: 5px 0;" onmouseover="this.style.color='#3498db'" onmouseout="this.style.color='#666'">View Firm Details</a>
+						</div>
+						
+						<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
+							<div style="display: flex; align-items: center;">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM16.2 16.2L11 13V7H12.5V12.2L17 14.9L16.2 16.2Z" fill="#999"/>
+								</svg>
+								<span style="margin-left: 6px; font-size: 13px; color: #666;">Expires in: <span style="font-weight: bold;">2 days</span></span>
+							</div>
+							<div>
+								<span style="font-size: 13px; color: #666;">Verified <span style="color: #20c997;">✓</span></span>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Deal Card 2 -->
+				<div style="background-color: white; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; position: relative; height: 100%;" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 15px 30px rgba(77, 171, 247, 0.15)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.08)';">
+					<div style="position: relative; overflow: hidden;">
+						<div style="position: absolute; top: 15px; right: 15px; z-index: 10;">
+							<span style="background: linear-gradient(135deg, #4dabf7, #3b8ce4); padding: 6px 12px; border-radius: 30px; font-size: 12px; font-weight: bold; color: white; box-shadow: 0 4px 10px rgba(77, 171, 247, 0.3);">EXCLUSIVE</span>
+						</div>
+						<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/topstep-e1743513282540.png" style="width: 100%; height: 100px; object-fit: cover; transition: transform 0.5s;" alt="Topstep" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+						<div style="position: absolute; bottom: 0; left: 0; right: 0; height: 40px; background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);"></div>
+					</div>
+					<div style="padding: 20px; display: flex; flex-direction: column; height: calc(100% - 100px);">
+						<div style="display: flex; align-items: center; margin-bottom: 15px;">
+							<div style="width: 50px; height: 50px; background-color: #f8f9fa; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 12px; border: 1px solid #eee; box-shadow: 0 4px 10px rgba(0,0,0,0.05); overflow: hidden;">
+								<img src="https://fundedprogramfinder.com/wp-content/uploads/2025/03/topstep-e1743513282540.png" alt="Topstep logo" style="width: 80%; height: 80%; object-fit: contain;">
+							</div>
+							<div>
+								<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #2c3e50; font-weight: 700;">Topstep Trader</h3>
+								<div style="display: flex; align-items: center;">
+									<span style="font-size: 20px; font-weight: bold; background: linear-gradient(135deg, #4dabf7, #3b8ce4); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">30% OFF</span>
+									<span style="margin-left: 10px; background-color: rgba(77, 171, 247, 0.1); color: #4dabf7; padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: bold;">SAVE $49.50</span>
+								</div>
+							</div>
+						</div>
+						
+						<div style="background-color: #f8f9fa; padding: 15px; border-radius: 12px; margin-bottom: 15px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+								<span style="color: #666; font-size: 14px;">Regular Price:</span>
+								<span style="text-decoration: line-through; color: #999; font-size: 14px;">$165</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 10px;">
+								<span style="font-size: 15px; color: #2c3e50;">Deal Price:</span>
+								<span style="color: #4dabf7; font-size: 18px;">$115.50</span>
+							</div>
+							<div style="margin-top: 10px; font-size: 14px; color: #555;">
+								<span style="display: block; margin-bottom: 6px;">✓ First month subscription</span>
+								<span style="display: block; margin-bottom: 6px;">✓ All trading products</span>
+								<span style="display: block;">✓ Profit split: <strong>90%</strong></span>
+							</div>
+						</div>
+						
+						<div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
+							<button style="width: 100%; padding: 12px; background: linear-gradient(135deg, #4dabf7, #3b8ce4); color: white; border: none; border-radius: 8px; font-weight: 600; font-size: 15px; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 10px rgba(77, 171, 247, 0.2);" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 15px rgba(77, 171, 247, 0.3)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 10px rgba(77, 171, 247, 0.2)';">Get This Deal</button>
+							<a href="#" style="text-align: center; color: #666; text-decoration: none; font-size: 14px; transition: color 0.3s; padding: 5px 0;" onmouseover="this.style.color='#4dabf7'" onmouseout="this.style.color='#666'">View Firm Details</a>
+						</div>
+						
+						<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
+							<div style="display: flex; align-items: center;">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM16.2 16.2L11 13V7H12.5V12.2L17 14.9L16.2 16.2Z" fill="#999"/>
+								</svg>
+								<span style="margin-left: 6px; font-size: 13px; color: #666;">Expires in: <span style="font-weight: bold;">5 days</span></span>
+							</div>
+							<div>
+								<span style="font-size: 13px; color: #666;">Verified <span style="color: #20c997;">✓</span></span>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Deal Card 3 -->
+				<div style="background-color: white; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; position: relative; height: 100%;" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 15px 30px rgba(32, 201, 151, 0.15)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.08)';">
+					<div style="position: relative; overflow: hidden;">
+						<div style="position: absolute; top: 15px; right: 15px; z-index: 10;">
+							<span style="background: linear-gradient(135deg, #20c997, #0ca678); padding: 6px 12px; border-radius: 30px; font-size: 12px; font-weight: bold; color: white; box-shadow: 0 4px 10px rgba(32, 201, 151, 0.3);">NEW</span>
+						</div>
+						<img src="https://via.placeholder.com/400x200/3498db/ffffff?text=Apex" style="width: 100%; height: 100px; object-fit: cover; transition: transform 0.5s;" alt="Apex" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+						<div style="position: absolute; bottom: 0; left: 0; right: 0; height: 40px; background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);"></div>
+					</div>
+					<div style="padding: 20px; display: flex; flex-direction: column; height: calc(100% - 100px);">
+						<div style="display: flex; align-items: center; margin-bottom: 15px;">
+							<div style="width: 50px; height: 50px; background-color: #f8f9fa; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 12px; border: 1px solid #eee; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+								<svg width="30" height="30" viewBox="0 0 100 40">
+									<text x="50" y="25" font-family="Arial" font-size="18" font-weight="bold" fill="#333" text-anchor="middle">Apex</text>
+								</svg>
+							</div>
+							<div>
+								<h3 style="margin: 0 0 5px 0; font-size: 18px; color: #2c3e50; font-weight: 700;">Apex Trader</h3>
+								<div style="display: flex; align-items: center;">
+									<span style="font-size: 20px; font-weight: bold; background: linear-gradient(135deg, #20c997, #0ca678); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">20% OFF</span>
+									<span style="margin-left: 10px; background-color: rgba(32, 201, 151, 0.1); color: #20c997; padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: bold;">SAVE $60</span>
+								</div>
+							</div>
+						</div>
+						
+						<div style="background-color: #f8f9fa; padding: 15px; border-radius: 12px; margin-bottom: 15px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);">
+							<div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+								<span style="color: #666; font-size: 14px;">Regular Price:</span>
+								<span style="text-decoration: line-through; color: #999; font-size: 14px;">$300</span>
+							</div>
+							<div style="display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 10px;">
+								<span style="font-size: 15px; color: #2c3e50;">Deal Price:</span>
+								<span style="color: #20c997; font-size: 18px;">$240</span>
+							</div>
+							<div style="margin-top: 10px; font-size: 14px; color: #555;">
+								<span style="display: block; margin-bottom: 6px;">✓ $100K & $200K accounts</span>
+								<span style="display: block; margin-bottom: 6px;">✓ Includes free reset</span>
+								<span style="display: block;">✓ Profit split: <strong>85%</strong></span>
+							</div>
+						</div>
+						
+						<div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
+							<button style="width: 100%; padding: 12px; background: linear-gradient(135deg, #20c997, #0ca678); color: white; border: none; border-radius: 8px; font-weight: 600; font-size: 15px; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 10px rgba(32, 201, 151, 0.2);" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 15px rgba(32, 201, 151, 0.3)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 10px rgba(32, 201, 151, 0.2)';">Get This Deal</button>
+							<a href="#" style="text-align: center; color: #666; text-decoration: none; font-size: 14px; transition: color 0.3s; padding: 5px 0;" onmouseover="this.style.color='#20c997'" onmouseout="this.style.color='#666'">View Firm Details</a>
+						</div>
+						
+						<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
+							<div style="display: flex; align-items: center;">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM16.2 16.2L11 13V7H12.5V12.2L17 14.9L16.2 16.2Z" fill="#999"/>
+								</svg>
+								<span style="margin-left: 6px; font-size: 13px; color: #666;">Expires in: <span style="font-weight: bold;">7 days</span></span>
+							</div>
+							<div>
+								<span style="font-size: 13px; color: #666;">Verified <span style="color: #20c997;">✓</span></span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<div style="text-align: center; margin-top: 40px;">
+				<button style="padding: 12px 30px; background-color: transparent; color: var(--primary-color); border: 2px solid var(--primary-color); border-radius: 30px; font-weight: 600; cursor: pointer; transition: all 0.3s;" onmouseover="this.style.backgroundColor='var(--primary-color)';this.style.color='white';" onmouseout="this.style.backgroundColor='transparent';this.style.color='var(--primary-color)'">View All Deals</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="featured-programs">
+		<div class="container">
+			<div class="section-title">
+				<h2>Featured Trading Programs</h2>
+				<p>Compare our top-rated proprietary trading firms with the best offers and success rates</p>
+			</div>
+			
+			<div class="programs-grid">
+				<!-- Program Card 1 -->
+				<div class="program-card">
+					<div class="program-header">
+						<svg class="program-logo" width="100" height="40" viewBox="0 0 100 40">
+							<text x="50" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333" text-anchor="middle">FTMO</text>
+						</svg>
+						<span class="program-badge">Popular</span>
+					</div>
+					<div class="program-body">
+						<h3 class="program-title">FTMO Challenge</h3>
+						<div class="program-features">
+							<div class="feature-item">
+								<span class="feature-label">Account Size</span>
+								<span class="feature-value">$100,000</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Profit Split</span>
+								<span class="feature-value">80%</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Time to Funded</span>
+								<span class="feature-value">~30 days</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Discount</span>
+								<span class="feature-value">10% OFF</span>
+							</div>
+						</div>
+					</div>
+					<div class="program-footer">
+						<button class="btn-details" style="background-color: #1D9A9A; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: 600; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</button>
+						<button class="btn-primary">Get Started</button>
+					</div>
+				</div>
+				
+				<!-- Program Card 2 -->
+				<div class="program-card">
+					<div class="program-header">
+						<svg class="program-logo" width="100" height="40" viewBox="0 0 100 40">
+							<text x="50" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333" text-anchor="middle">Topstep</text>
+						</svg>
+						<span class="program-badge">Best Value</span>
+					</div>
+					<div class="program-body">
+						<h3 class="program-title">Topstep Trader</h3>
+						<div class="program-features">
+							<div class="feature-item">
+								<span class="feature-label">Account Size</span>
+								<span class="feature-value">$150,000</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Profit Split</span>
+								<span class="feature-value">90%</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Time to Funded</span>
+								<span class="feature-value">~20 days</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Discount</span>
+								<span class="feature-value">15% OFF</span>
+							</div>
+						</div>
+					</div>
+					<div class="program-footer">
+						<button class="btn-details" style="background-color: #1D9A9A; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: 600; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</button>
+						<button class="btn-primary">Get Started</button>
+					</div>
+				</div>
+				
+				<!-- Program Card 3 -->
+				<div class="program-card">
+					<div class="program-header">
+						<svg class="program-logo" width="100" height="40" viewBox="0 0 100 40">
+							<text x="50" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333" text-anchor="middle">Apex</text>
+						</svg>
+						<span class="program-badge">Fast Track</span>
+					</div>
+					<div class="program-body">
+						<h3 class="program-title">Apex Accelerated</h3>
+						<div class="program-features">
+							<div class="feature-item">
+								<span class="feature-label">Account Size</span>
+								<span class="feature-value">$200,000</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Profit Split</span>
+								<span class="feature-value">85%</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Time to Funded</span>
+								<span class="feature-value">~15 days</span>
+							</div>
+							<div class="feature-item">
+								<span class="feature-label">Discount</span>
+								<span class="feature-value">20% OFF</span>
+							</div>
+						</div>
+					</div>
+					<div class="program-footer">
+						<button class="btn-details" style="background-color: #1D9A9A; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: 600; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">View Details</button>
+						<button class="btn-primary">Get Started</button>
+					</div>
+				</div>
+			</div>
+			
+			<div class="view-all-container">
+				<button class="btn-view-all">View All Programs</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="testimonials-section" style="padding: 60px 0; background-color: #fff;">
+		<div class="container">
+			<div class="section-title" style="text-align: center; margin-bottom: 40px;">
+				<h2 style="font-size: 32px; margin-bottom: 10px; color: #1D9A9A;">Trader Success Stories</h2>
+				<p style="font-size: 16px; color: #666; max-width: 700px; margin: 0 auto;">Hear from traders who found success with our recommended prop firms</p>
+			</div>
+			
+			<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 30px;">
+				<!-- Testimonial 1 -->
+				<div style="flex: 0 0 calc(33.333% - 20px); min-width: 300px; background-color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 30px; position: relative;">
+					<div style="position: absolute; top: -15px; left: 30px; width: 30px; height: 30px;">
+						<svg viewBox="0 0 24 24" fill="#1D9A9A" width="30" height="30">
+							<path d="M6.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L9.758 4.03c0 0-.218.052-.597.144C8.97 4.222 8.737 4.278 8.472 4.345c-.271.05-.56.187-.882.312C7.272 4.799 6.904 4.895 6.562 5.123c-.344.218-.741.4-1.091.692C5.132 6.116 4.723 6.377 4.421 6.76c-.33.358-.656.734-.909 1.162C3.219 8.33 3.02 8.778 2.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C2.535 17.474 4.338 19 6.5 19c2.485 0 4.5-2.015 4.5-4.5S8.985 10 6.5 10zM17.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L20.758 4.03c0 0-.218.052-.597.144-.191.048-.424.104-.689.171-.271.05-.56.187-.882.312-.317.143-.686.238-1.028.467-.344.218-.741.4-1.091.692-.339.301-.748.562-1.05.944-.33.358-.656.734-.909 1.162C14.219 8.33 14.02 8.778 13.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C13.535 17.474 15.338 19 17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10z"/>
+						</svg>
+					</div>
+					<p style="font-style: italic; color: #666; line-height: 1.6; margin-bottom: 20px; margin-top: 15px;">After failing with two other prop firms, I found FTMO through this site. Their clear rules and excellent support helped me pass the challenge in just 12 days. Now I'm trading a $100K account and made over $8,000 in my first month!</p>
+					<div style="display: flex; align-items: center;">
+						<div style="width: 50px; height: 50px; border-radius: 50%; background-color: #1D9A9A; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">JM</div>
+						<div>
+							<h4 style="margin: 0; font-size: 16px; color: #333;">James Miller</h4>
+							<p style="margin: 0; font-size: 14px; color: #666;">Forex Trader, FTMO</p>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial 2 -->
+				<div style="flex: 0 0 calc(33.333% - 20px); min-width: 300px; background-color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 30px; position: relative;">
+					<div style="position: absolute; top: -15px; left: 30px; width: 30px; height: 30px;">
+						<svg viewBox="0 0 24 24" fill="#1D9A9A" width="30" height="30">
+							<path d="M6.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L9.758 4.03c0 0-.218.052-.597.144C8.97 4.222 8.737 4.278 8.472 4.345c-.271.05-.56.187-.882.312C7.272 4.799 6.904 4.895 6.562 5.123c-.344.218-.741.4-1.091.692C5.132 6.116 4.723 6.377 4.421 6.76c-.33.358-.656.734-.909 1.162C3.219 8.33 3.02 8.778 2.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C2.535 17.474 4.338 19 6.5 19c2.485 0 4.5-2.015 4.5-4.5S8.985 10 6.5 10zM17.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L20.758 4.03c0 0-.218.052-.597.144-.191.048-.424.104-.689.171-.271.05-.56.187-.882.312-.317.143-.686.238-1.028.467-.344.218-.741.4-1.091.692-.339.301-.748.562-1.05.944-.33.358-.656.734-.909 1.162C14.219 8.33 14.02 8.778 13.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C13.535 17.474 15.338 19 17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10z"/>
+						</svg>
+					</div>
+					<p style="font-style: italic; color: #666; line-height: 1.6; margin-bottom: 20px; margin-top: 15px;">This website helped me compare different prop firms and find one that matched my trading style. I chose Topstep for futures trading and passed their evaluation in 3 weeks. Their coaching resources were invaluable, and I've been consistently profitable for 6 months now.</p>
+					<div style="display: flex; align-items: center;">
+						<div style="width: 50px; height: 50px; border-radius: 50%; background-color: #1D9A9A; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">SR</div>
+						<div>
+							<h4 style="margin: 0; font-size: 16px; color: #333;">Sarah Rodriguez</h4>
+							<p style="margin: 0; font-size: 14px; color: #666;">Futures Trader, Topstep</p>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial 3 -->
+				<div style="flex: 0 0 calc(33.333% - 20px); min-width: 300px; background-color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 30px; position: relative;">
+					<div style="position: absolute; top: -15px; left: 30px; width: 30px; height: 30px;">
+						<svg viewBox="0 0 24 24" fill="#3498db" width="30" height="30">
+							<path d="M6.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L9.758 4.03c0 0-.218.052-.597.144C8.97 4.222 8.737 4.278 8.472 4.345c-.271.05-.56.187-.882.312C7.272 4.799 6.904 4.895 6.562 5.123c-.344.218-.741.4-1.091.692C5.132 6.116 4.723 6.377 4.421 6.76c-.33.358-.656.734-.909 1.162C3.219 8.33 3.02 8.778 2.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C2.535 17.474 4.338 19 6.5 19c2.485 0 4.5-2.015 4.5-4.5S8.985 10 6.5 10zM17.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L20.758 4.03c0 0-.218.052-.597.144-.191.048-.424.104-.689.171-.271.05-.56.187-.882.312-.317.143-.686.238-1.028.467-.344.218-.741.4-1.091.692-.339.301-.748.562-1.05.944-.33.358-.656.734-.909 1.162C14.219 8.33 14.02 8.778 13.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C13.535 17.474 15.338 19 17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10z"/>
+						</svg>
+					</div>
+					<p style="font-style: italic; color: #666; line-height: 1.6; margin-bottom: 20px; margin-top: 15px;">As a crypto trader, I was looking for a prop firm that understood the 24/7 nature of the market. The comparison tool on this site helped me find E8 Funding, which offers excellent conditions for crypto traders. I'm now managing a $50K account and loving the flexibility.</p>
+					<div style="display: flex; align-items: center;">
+						<div style="width: 50px; height: 50px; border-radius: 50%; background-color: #1D9A9A; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">DK</div>
+						<div>
+							<h4 style="margin: 0; font-size: 16px; color: #333;">David Kim</h4>
+							<p style="margin: 0; font-size: 14px; color: #666;">Crypto Trader, E8 Funding</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<div style="text-align: center; margin-top: 40px;">
+				<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#167575'" onmouseout="this.style.backgroundColor='#1D9A9A'">Read More Success Stories</a>
+			</div>
+		</div>
+	</section>
+
+<section class="faq-section" style="padding: 60px 0; background-color: #f8f9fa;">
+		<div class="container">
+			<div class="section-title" style="text-align: center; margin-bottom: 40px;">
+				<h2 style="font-size: 32px; margin-bottom: 10px; color: #333;">Frequently Asked Questions</h2>
+				<p style="font-size: 16px; color: #666; max-width: 700px; margin: 0 auto;">Everything you need to know about prop firms and funded trading</p>
+			</div>
+			
+			<div style="max-width: 800px; margin: 0 auto;">
+				<!-- FAQ Item 1 -->
+				<div style="margin-bottom: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden;">
+					<div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none';">
+						<h3 style="margin: 0; font-size: 18px; color: #333;">What is a proprietary trading firm?</h3>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="6 9 12 15 18 9"></polyline>
+						</svg>
+					</div>
+					<div style="padding: 20px; display: none; background-color: #f9f9f9;">
+						<p style="margin: 0; color: #666; line-height: 1.6;">A proprietary trading firm (prop firm) is a company that provides capital to traders to trade financial markets. Unlike traditional trading where you use your own money, prop firms allow you to trade with their capital after passing certain evaluation tests. If you make profits, you get to keep a percentage (typically 70-90%) while the firm keeps the rest.</p>
+					</div>
+				</div>
+				
+				<!-- FAQ Item 2 -->
+				<div style="margin-bottom: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden;">
+					<div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none';">
+						<h3 style="margin: 0; font-size: 18px; color: #333;">How do prop firm challenges work?</h3>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="6 9 12 15 18 9"></polyline>
+						</svg>
+					</div>
+					<div style="padding: 20px; display: none; background-color: #f9f9f9;">
+						<p style="margin: 0; color: #666; line-height: 1.6;">Prop firm challenges typically involve a multi-phase evaluation process. First, you pay a one-time fee to enter the challenge. Then you must trade a demo account following specific rules (like profit targets and maximum drawdown limits). If you pass all phases, you receive a funded account where you can trade with the firm's capital and earn a share of the profits you generate.</p>
+					</div>
+				</div>
+				
+				<!-- FAQ Item 3 -->
+				<div style="margin-bottom: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden;">
+					<div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none';">
+						<h3 style="margin: 0; font-size: 18px; color: #333;">Are prop firms legitimate?</h3>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="6 9 12 15 18 9"></polyline>
+						</svg>
+					</div>
+					<div style="padding: 20px; display: none; background-color: #f9f9f9;">
+						<p style="margin: 0; color: #666; line-height: 1.6;">Many prop firms are legitimate businesses that genuinely want to find talented traders. However, the industry also has some questionable operators. Reputable firms have transparent rules, fair evaluation processes, and consistent payout histories. We recommend researching thoroughly, reading reviews, and starting with well-established firms like those featured on our site.</p>
+					</div>
+				</div>
+				
+				<!-- FAQ Item 4 -->
+				<div style="margin-bottom: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden;">
+					<div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none';">
+						<h3 style="margin: 0; font-size: 18px; color: #333;">How much can I earn with a prop firm?</h3>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="6 9 12 15 18 9"></polyline>
+						</svg>
+					</div>
+					<div style="padding: 20px; display: none; background-color: #f9f9f9;">
+						<p style="margin: 0; color: #666; line-height: 1.6;">Your earnings depend on your trading performance, account size, and the profit split offered by the firm. For example, with a $100,000 funded account and an 80% profit split, if you make 10% ($10,000) in a month, you would earn $8,000. However, trading involves risk, and many traders don't consistently achieve such returns. Success requires skill, discipline, and a proven strategy.</p>
+					</div>
+				</div>
+				
+				<!-- FAQ Item 5 -->
+				<div style="margin-bottom: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden;">
+					<div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none';">
+						<h3 style="margin: 0; font-size: 18px; color: #333;">Which markets can I trade with prop firms?</h3>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="6 9 12 15 18 9"></polyline>
+						</svg>
+					</div>
+					<div style="padding: 20px; display: none; background-color: #f9f9f9;">
+						<p style="margin: 0; color: #666; line-height: 1.6;">Different prop firms specialize in different markets. Most offer forex trading, while others focus on futures, stocks, cryptocurrencies, or a combination. When choosing a firm, make sure they support the markets you're experienced in trading. Our comparison table shows which markets each firm supports to help you find the right match for your trading style.</p>
+					</div>
+				</div>
+			</div>
+			
+			<div style="text-align: center; margin-top: 30px;">
+				<a href="#" style="display: inline-block; background-color: #1D9A9A; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: 500; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#167575'" onmouseout="this.style.backgroundColor='#1D9A9A'">View All FAQs</a>
+			</div>
+		</div>
+	</section>
+
+	<footer style="background-color: #0A3D4F; color: #fff; padding: 60px 0 30px; margin-top: 60px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+			<div style="display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: 40px;">
+				<!-- Company Info -->
+				<div style="flex: 1; min-width: 250px; margin-bottom: 30px; padding-right: 30px;">
+					<div style="margin-bottom: 20px;">
+						<h3 style="font-size: 24px; margin-bottom: 15px; color: #1D9A9A;">Funded Program Guide</h3>
+						<p style="color: #aaa; line-height: 1.6; margin-bottom: 20px;">Your trusted resource for comparing and finding the best proprietary trading firms to help you succeed in your trading career.</p>
+					</div>
+					<div class="social-icons" style="display: flex; gap: 15px; margin-top: 20px;">
+						<a href="#" style="display: inline-block; width: 36px; height: 36px; background-color: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#1D9A9A'" onmouseout="this.style.backgroundColor='rgba(255,255,255,0.1)'">
+							<img src="../cdn.jsdelivr.net/npm/simple-icons@9/icons/facebook.svg" alt="Facebook" style="width: 18px; height: 18px; filter: invert(100%);">
+						</a>
+						<a href="#" style="display: inline-block; width: 36px; height: 36px; background-color: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#3498db'" onmouseout="this.style.backgroundColor='rgba(255,255,255,0.1)'">
+							<img src="../cdn.jsdelivr.net/npm/simple-icons@9/icons/instagram.svg" alt="Instagram" style="width: 18px; height: 18px; filter: invert(100%);">
+						</a>
+						<a href="#" style="display: inline-block; width: 36px; height: 36px; background-color: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#3498db'" onmouseout="this.style.backgroundColor='rgba(255,255,255,0.1)'">
+							<img src="../cdn.jsdelivr.net/npm/simple-icons@9/icons/x.svg" alt="X" style="width: 18px; height: 18px; filter: invert(100%);">
+						</a>
+						<a href="#" style="display: inline-block; width: 36px; height: 36px; background-color: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#3498db'" onmouseout="this.style.backgroundColor='rgba(255,255,255,0.1)'">
+							<img src="../cdn.jsdelivr.net/npm/simple-icons@9/icons/youtube.svg" alt="YouTube" style="width: 18px; height: 18px; filter: invert(100%);">
+						</a>
+						<a href="#" style="display: inline-block; width: 36px; height: 36px; background-color: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#3498db'" onmouseout="this.style.backgroundColor='rgba(255,255,255,0.1)'">
+							<img src="../cdn.jsdelivr.net/npm/simple-icons@9/icons/discord.svg" alt="Discord" style="width: 18px; height: 18px; filter: invert(100%);">
+						</a>
+					</div>
+				</div>
+				
+				<!-- Quick Links -->
+				<div style="flex: 1; min-width: 180px; margin-bottom: 30px;">
+					<h4 style="font-size: 18px; margin-bottom: 20px; color: #fff; position: relative; padding-bottom: 10px;">
+						Quick Links
+						<span style="position: absolute; bottom: 0; left: 0; width: 40px; height: 3px; background-color: #1D9A9A;"></span>
+					</h4>
+					<ul style="list-style: none; padding: 0; margin: 0;">
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Home</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Compare Programs</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Top Rated Firms</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Trading Resources</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Blog</a></li>
+					</ul>
+				</div>
+				
+				<!-- Resources -->
+				<div style="flex: 1; min-width: 180px; margin-bottom: 30px;">
+					<h4 style="font-size: 18px; margin-bottom: 20px; color: #fff; position: relative; padding-bottom: 10px;">
+						Resources
+						<span style="position: absolute; bottom: 0; left: 0; width: 40px; height: 3px; background-color: #1D9A9A;"></span>
+					</h4>
+					<ul style="list-style: none; padding: 0; margin: 0;">
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Beginner's Guide</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Trading Strategies</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Risk Management</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Prop Firm Reviews</a></li>
+						<li style="margin-bottom: 12px;"><a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">FAQ</a></li>
+					</ul>
+				</div>
+				
+				<!-- Contact Info -->
+				<div style="flex: 1; min-width: 250px; margin-bottom: 30px;">
+					<h4 style="font-size: 18px; margin-bottom: 20px; color: #fff; position: relative; padding-bottom: 10px;">
+						Contact Us
+						<span style="position: absolute; bottom: 0; left: 0; width: 40px; height: 3px; background-color: #1D9A9A;"></span>
+					</h4>
+					<div style="margin-bottom: 15px;">
+						<p style="display: flex; align-items: center; color: #aaa; margin-bottom: 10px;">
+							<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
+								<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+							</svg>
+							+1 (555) 123-4567
+						</p>
+						<p style="display: flex; align-items: center; color: #aaa; margin-bottom: 10px;">
+							<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
+								<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+								<polyline points="22,6 12,13 2,6"></polyline>
+							</svg>
+							support@fundedprogramfinder.com
+						</p>
+						<p style="display: flex; align-items: center; color: #aaa; margin-bottom: 10px;">
+							<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
+								<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+								<circle cx="12" cy="10" r="3"></circle>
+							</svg>
+							New York, NY 10001, USA
+						</p>
+					</div>
+					
+					<!-- Newsletter -->
+					<div style="margin-top: 20px;">
+						<h5 style="font-size: 16px; margin-bottom: 15px; color: #fff;">Subscribe to Newsletter</h5>
+						<div style="display: flex;">
+							<input type="email" placeholder="Your email" style="flex: 1; padding: 10px; border: none; border-radius: 4px 0 0 4px; background-color: rgba(255,255,255,0.1); color: #fff; outline: none;">
+							<button style="background-color: #1D9A9A; color: white; border: none; padding: 10px 15px; border-radius: 0 4px 4px 0; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#0A3D4F'" onmouseout="this.style.backgroundColor='#1D9A9A'">
+								<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<line x1="22" y1="2" x2="11" y2="13"></line>
+									<polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- Divider -->
+			<div style="height: 1px; background-color: rgba(255,255,255,0.1); margin: 20px 0;"></div>
+			
+			<!-- Bottom Footer -->
+			<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding-top: 20px;">
+				<p style="color: #aaa; margin: 10px 0;">© 2023 Funded Program Guide. All rights reserved.</p>
+				
+				<div class="footer-links" style="display: flex; flex-wrap: wrap; gap: 20px; margin: 10px 0;">
+					<a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Terms of Service</a>
+					<a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Privacy Policy</a>
+					<a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Disclaimer</a>
+					<a href="#" style="color: #aaa; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#1D9A9A'" onmouseout="this.style.color='#aaa'">Contact Us</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script>
+		// Simple JavaScript for filter button functionality
+		document.addEventListener('DOMContentLoaded', function() {
+			const filterButtons = document.querySelectorAll('.filter-btn');
+			
+			filterButtons.forEach(button => {
+				button.addEventListener('click', function() {
+					// Remove active class from all buttons
+					filterButtons.forEach(btn => btn.classList.remove('active'));
+					
+					// Add active class to clicked button
+					this.classList.add('active');
+					
+					// Here you would typically filter the content based on the selected category
+					// For this demo, we're just toggling the active state
+				});
+			});
+		});
+	</script>
+</body>
+</html>

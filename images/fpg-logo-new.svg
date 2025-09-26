@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <g>
+    <path d="M112.5 293.8L186.3 220l73.7 73.8 73.8-73.8 73.7 73.8 73.8-73.8-73.8-73.7-73.7 73.7-73.8-73.7-73.7 73.7-73.8-73.7-73.7 73.7 73.7 73.8z" fill="#1a9a9a"/>
+    <path d="M260 293.8l73.8-73.8 73.7 73.8 73.8-73.8-73.8-73.7-73.7 73.7-73.8-73.7-36.9 36.9 36.9 36.8 36.9-36.8 36.8 36.8-36.8 36.9-36.9-36.9-36.9 36.9z" fill="#1a9a9a"/>
+    <path d="M407.5 220l73.8 73.8V220l-73.8-73.7z" fill="#1a9a9a"/>
+    <path d="M105 350h290v40H105z" fill="#002e3d"/>
+    <path d="M105 400h290v40H105z" fill="#002e3d"/>
+  </g>
+  <text x="105" y="380" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#002e3d">FUNDED</text>
+  <text x="105" y="430" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#002e3d">PROGRAMGUIDE</text>
+</svg>
