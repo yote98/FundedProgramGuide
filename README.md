@@ -1,4 +1,4 @@
-# Funded Program Finder
+# Funded Program Guide
 
 A website that helps users find and compare funded trading programs from various prop firms.
 
@@ -11,5 +11,4 @@ A website that helps users find and compare funded trading programs from various
 ## How to Use
 Simply open index.html in your browser to view the website locally.
 
-## Credits
-Original website: [fundedprogramfinder.com](https://fundedprogramfinder.com)
+
